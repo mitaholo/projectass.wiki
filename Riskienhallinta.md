@@ -1,4 +1,4 @@
-| ID | Nimi | Luokitus | Vakavuus | Todennäköisyys | Seuraus vastuu | Riskien minimointi suunnitelma | Jos riski tapahtuu |
+| ID | Nimi | Vakavuus | Todennäköisyys | Seuraus vastuu | Riskien minimointi suunnitelma | Jos riski tapahtuu |
 |:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|
 | R1 | Projektin jäsen sairastuu | Poissa olo | 2 | 50% | Scrum | Poissa oleva jäsen ilmoittaa poissa olostaan aikaisin | - | Tarvittaessa poissa olevan työt siirretään muille | 
 | R2 | Project member absent (short time) | Absence | 3 | 2 | See above, correspondingly R1/R2 | If project member needs to be away he notices others before the date he'd be absent | - | Correspondingly R1/R2 | 
