@@ -1,8 +1,7 @@
 | ID | Nimi | Luokitus | Vakavuus | Todennäköisyys | Seuraus vastuu | Riskien minimointi suunnitelma | Jos riski tapahtuu |
 |:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|
-| R1 | Project leader gets sick | Absence | 2 | 2 | Project Team | Project leader notices others if he gets sick | - | Team members continue their given tasks. If tasks are done while leader is away, member asks new assignments from other members | 
-| R2 | Project member gets sick | Absence | 2 | 5 | Project Leader | Project member notices others if he gets sick | - | Project leader delegates tasks accordingly | 
-| R3 | Project member absent (short time) | Absence | 3 | 2 | See above, correspondingly R1/R2 | If project member needs to be away he notices others before the date he'd be absent | - | Correspondingly R1/R2 | 
+| R1 | Projektin jäsen sairastuu | Poissa olo | 2 | 50% | Scrum | Poissa oleva jäsen ilmoittaa poissa olostaan aikaisin | - | Tarvittaessa poissa olevan työt siirretään muille | 
+| R2 | Project member absent (short time) | Absence | 3 | 2 | See above, correspondingly R1/R2 | If project member needs to be away he notices others before the date he'd be absent | - | Correspondingly R1/R2 | 
 | R4 | Work stalls | Work flow | 2 | 8 | Project leader | Leader frequently asks if some member is stuck with some problem. | Team motivation | Member whose work stalls asks help from other team members and if necessary problem is looked together as team. | 
 | R5 | Labranet down for maintenance | Work Flow | 3 | 6 | All members | Usage of own computers | - | Team members bring their own laptops or use their home computers | 
 | R6 | Project member leaves | Absence | 4 | 1 | All members | - | - | Team contacts clients and inform about current situation. First email is to be sent and if client doesn't answer within 2 day, team tries to call them. | 
