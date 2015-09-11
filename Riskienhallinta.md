@@ -1,3 +1,5 @@
+Riskien seuranta vastuu on kaikilla jäsenillä ja riskien seurantaa suoritetaan enemmän Scrum kokouksissa.
+
 | ID | Nimi | Vakavuus | Todennäköisyys | Riskien minimointi suunnitelma | Jos riski tapahtuu |
 |:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|
 | R1 | Projektin jäsen sairastuu vakavasti | 3 | 20% | Poissa oleva jäsen ilmoittaa poissa olostaan aikaisin | Tarvittaessa poissa olevan työt siirretään muille | 
