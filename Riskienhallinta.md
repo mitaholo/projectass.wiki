@@ -24,8 +24,8 @@ Riskien seuranta vastuu on kaikilla jäsenillä ja riskien seurantaa suoritetaan
 Riskien vakavuus arvot:
   * 1 = Lievä haitta. Ei häiritse työn etenemistä.
   * 2 = Helppo ongelma. Saattaa häiritä lievästi työntekoa.
-  * 3 = Keskikokoinen ongelma. Häiritsee työntekoa. 
-  * 4 = Vakea ongelma. Työteko hidastuu merkittävästi tai pysähtyy.
+  * 3 = Keskikokoinen ongelma. Häiritsee työntekoa. Merkittävä haitta projektille.
+  * 4 = Vakea ongelma. Työteko hidastuu merkittävästi, pysähtyy tai korjaukset vievät paljon aikaa.
   * 5 = Vaarallinen ongelma. Projektin onnistuminen on vaarassa. Project ASS is in danger.
 
 Asiakkaan yhteystiedot:
