@@ -2,7 +2,7 @@
 |:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|:----|
 | R1 | Projektin jäsen sairastuu vakavasti | 3 | 20% | Poissa oleva jäsen ilmoittaa poissa olostaan aikaisin | Tarvittaessa poissa olevan työt siirretään muille | 
 | R2 | Projektin jäsen on päivän poissa | 1 | 50% | Poissa oleva jäsen ilmoittaa poissa olostaan aikaisin | Tarvittaessa poissa olevan työt siirretään muille | 
-| R3 | Työ ei edisty | 2 | 75% | Scrum kokouksessa katsotaan mitkä työt edistyvät ja millä tahdilla | Muutetaan tehtävän työmäärä arviota, annetaan tehtävä muulle tai siirretään tehtävään enemmän resursseja | 
+| R3 | Työ ei edisty odotetulla nopeudella | 2 | 75% | Scrum kokouksessa katsotaan mitkä työt edistyvät ja millä tahdilla | Muutetaan tehtävän työmäärä arviota, annetaan tehtävä muulle tai siirretään tehtävään enemmän resursseja | 
 | R4 | Labranet on kaatunut | 3 | 10% | Mitään ei ole tehtävissä | Omien työympäristöjen käyttö | 
 | R5 | Projektin jäsen lähtee | 4 | 5% | Projekti ryhmä pitää huolta jäsenistään ja siitä, ettei kukaan lähde projektista | Lähdöstä ilmoitetaan opintojakson vetäjälle ja tehtäviä pienennetään tai uudelleen jaetaan | 
 | R6 | Projektin jäsen stressaantuu | 2 | 70% | Scrum kokouksissa kysellään kuulumisia ja jäsenten strenssi tilannetta | Uudelleen järjestellään stressaantuneen jäsenen työtaakka ja uudelleen arvioidaan tulevaa työtaakkaa | 
