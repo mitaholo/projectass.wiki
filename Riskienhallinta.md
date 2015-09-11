@@ -15,6 +15,7 @@
 | R13 | Burnout | 4 | 10% | Kaikki ryhmän jäsenet yrittävät estää R6 | Jos jäsen joutuu burnoutin uhriksi, noudatetaan R12 ohjeita |
 | R14 | Projektin jäsenen motiaatio on vähissä | 1 | 90% | Ryhmän yleistä motiaavtio tasoa seurataan Scrum kokouksissa | Jos ryhmän jäsen kokee toisen työn motivoivammaksi, vaihdetaan työrooleja |
 | R15 | Kolmas osapuoli häiritsee töitä | 1 | 30% | - | Jos joku häiritsee ryhmän työskentelyä, häirikköä pyydetään lähtemään projektin työtilasta |
+| R16 | Riskienhallinta ei ole riittävä | 1 | 50% | Jäsenet tarkastavat riskienhallinnasta puuttuvia riskejä | Jäsenet lisäävät tai muokkaavat riskienhallintaan havaitsemiaan riskejä |
 
 Riskien seuranta vastuu on kaikilla jäsenillä ja riskien seurantaa suoritetaan enemmän Scrum kokouksissa.
 
