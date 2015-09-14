@@ -2,10 +2,12 @@
 
 * Testitapauksen suunnittelija: ArttuHeinonen
 * Date : 14.09.2015
+
 ### Testin kuvaus(Topic): Tarkista voiko lähetettävään taustakuvaan piilottaa mukaan haitallista koodia ja siirtyykö koodi tietokantaan.
 
 * Vaatimus/Syy: (VaatimusREQID10694)- Tietokantaan ei saisi tulla ylimääräistä dataa.
 * Alkutilanne (Pre-state): Käyttäjä ei ole vielä ladannut taustakuvaa.
+
 ### Testiaskeleet (Test Steps)
 
 * Avaa palvelun verkkosivu
