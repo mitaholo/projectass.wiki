@@ -51,3 +51,31 @@ Testaajalla on hallussaan palvelun kautta suodatettu kuva ja on tarkistettu onko
 Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS Kuvassa ei ole haitallista koodia FAIL Kuvassa on haitallista koodia
+
+# Testi 3
+
+### Testitapaus ID : TCID1273
+
+* Testitapauksen suunnittelija: Project Ass
+* Date : 14.09.2015
+
+### Testin kuvaus(Topic): Tarkista onko lähetettävässä taustakuvassa koko rajoituksia.
+
+* Vaatimus/Syy: (VaatimusREQID10674)- Tietokantaan ei saisi tulla yltiö raskasta dataa.
+* Alkutilanne (Pre-state): Käyttäjä ei ole vielä ladannut taustakuvaa.
+
+### Testiaskeleet (Test Steps)
+
+* Avaa palvelun verkkosivu
+* Hanki suuri kokoinen (yli 5000x5000) taustakuva tai luo sellainen.
+* Kirjaudu sisään ja paina enter
+* Odota kunnes palvelun etusivu aukeaa
+* Lataa palveluun suurikokoinen taustakuva
+* Lataa ladattu tastakuva ja katso hyväksytäänkö yli suuri taustakuva palvelimelle
+
+### Testin lopputilanne (End-State)
+
+Testaaja on ladannut kuvan selaimelle ja on tietoinen saiko kuvan lähetettyä palvelimelle vai ei.
+Testin "tuomio"/tulos (Pass/Fail Criteria):
+
+PASS Kuvaa ei ladata palvelimelle FAIL Kuva ladataan palvelimelle
