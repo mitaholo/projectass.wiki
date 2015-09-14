@@ -1,6 +1,6 @@
 ### Testitapaus ID : TCID1243
 
-* Testitapauksen suunnittelija: ArttuHeinonen
+* Testitapauksen suunnittelija: Project Ass
 * Date : 14.09.2015
 
 ### Testin kuvaus(Topic): Tarkista voiko lähetettävään taustakuvaan piilottaa mukaan haitallista koodia ja siirtyykö koodi tietokantaan.
