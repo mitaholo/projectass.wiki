@@ -1,27 +1,23 @@
-### Testitapaus ID : TCID1234
-Testitapauksen suunnittelija: NarsuMan
-Date : 26.06.2015
+### Testitapaus ID : TCID0001
+Testitapauksen suunnittelija: Project Ass
+Date : 14.09.2015
 
-### Testin kuvaus(Topic): Tarkista kirjautumiseen kuluva aika palvelun ollessa kuormitettu 50 %
-Vaatimus/Syy: (VaatimusREQID10202)- Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (5) sekuntia
-Alkutilanne (Pre-state): Palvelu saavutettavissa, Kuormitusgeneraattori asetettu 50 %iin. Testaajalla käytössä kello ajanottoa varten.
+### Testin kuvaus(Topic): Miten järjestelmä reagoi, jos useampi käyttäjä editoi samaa lappua yhtä aikaa?
+Vaatimus/Syy: (VaatimusREQID0001)- Järjestelmä ei saa hajota tai kadottaa dataa usean käyttäjän editoidessa samaa lappua samanaikaisesti
+Alkutilanne (Pre-state): Kaksi käyttäjää samalla lankulla yhtä aikaa
 
 ### Testiaskeleet (Test Steps)
-Avaa palvelun verkkosivu
-Nollaa ajanotto (kello)
-Kirjaudu sisään ja paina enter (käynnistä samalla ajanotto)
-Odota kunnes palvelun etusivu aukeaa ja näet "Willkommeniah"-viestin
-Pysäytä kello
-Kirjaa kulunut aika
-Kirjaudu ulos palvelusta
-
-### Huomioitava testin aikana
-Huomioi: Kirjautumisen aikana näyttö ei välky
-Huomioi: Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
-Huomioi: Tervetuloviesti ilmestyy välittömästi
+1. Käyttäjä A kirjautuu sisään
+2. A luo lankun
+3. A luo lankulle lapun
+4. A jakaa lankun käyttäjälle B
+5. Molemmat käyttäjät alkavat editoida lappua ja kirjoittavat sille erilaiset tekstit.
+6. A tallentaa tekemänsä muutokset B:n ollessa vielä editoimassa lappua.
+7. B tallentaa omat muutoksensa.
 
 ### Testin lopputilanne (End-State)
-Kirjatumissivu näkyvissä ja uusi käyttäjä voi kirjautua palveluun.
+Molemmat käyttäjät ovat tallentaneet tekemänsä muutokset. Mitä lapulla näkyy?
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
-PASS Aikaa kului < 5 sekuntia FAIL Aika > 5 sekuntia
+PASS Järjestelmä ilmoittaa käyttäjälle B editoitavan lapun muuttuneen tai säilyttää muulla keinolla A:n tekemät muutokset B:n tallentaessa omansa.
+FAIL A:n tekemät muutokset katoavat bittiavaruuteen tai koko järjestelmä kaatuu ja internet tuhoutuu.
