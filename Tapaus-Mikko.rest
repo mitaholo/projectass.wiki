@@ -5,15 +5,19 @@ Tapaus Mikko
 ============
 
 Selain: Firefox
+
 Käyttöjärjestelmä: Ubuntu
 
 Mikko Holopainen
+
 Ammatti: Turhautunut opiskelija
+
 Ikä: Vanha
 
 Haluaa vain saada tehtävän pois alta ja jatkaa harjoitustöiden tekemistä.
 
 Päätoimija: Mikko Holopainen
+
 Rooli: Admin
 
 
