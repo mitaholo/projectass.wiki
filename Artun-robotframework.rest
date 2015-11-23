@@ -17,6 +17,9 @@ Päätoimittaja: Arttu Heinonen
 
 Rooli: admin
 
+============
+Login testit
+============
 .. code:: robotframework
 
    *** Settings ***
@@ -41,6 +44,8 @@ Rooli: admin
    Fill username
        Input Text    ${USERNAME_FIELD}   ${VALID_USERNAME} 
 
+Admin yrittää kirjautua Testlinkkiin oikeilla tunnuksillaan.
+.. code:: robotframework
    *** Test Cases ***
    Admin tries to login to Testlink with valid login parameters
        Open Testlink login page
