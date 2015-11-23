@@ -20,6 +20,7 @@ Rooli: admin
 ============
 Login testit
 ============
+
 .. code:: robotframework
 
    *** Settings ***
@@ -47,6 +48,7 @@ Login testit
 Admin yrittää kirjautua Testlinkkiin oikeilla tunnuksillaan.
 
 .. code:: robotframework
+
    *** Test Cases ***
    Admin tries to login to Testlink with valid login parameters
        Open Testlink login page
