@@ -44,6 +44,10 @@ Login testin asetukset
    Fill username
        Input Text    ${USERNAME_FIELD}   ${VALID_USERNAME} 
 
+=====================
+Login testi tapaukset
+=====================
+
 Admin yrittää kirjautua Testlinkkiin oikeilla tunnuksillaan.
 
 .. code:: robotframework
