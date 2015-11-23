@@ -17,9 +17,9 @@ Päätoimittaja: Arttu Heinonen
 
 Rooli: admin
 
-============
-Login testit
-============
+======================
+Login testin asetukset
+======================
 
 .. code:: robotframework
 
@@ -59,6 +59,9 @@ Admin yrittää kirjautua Testlinkkiin oikeilla tunnuksillaan.
        [Teardown]   Close Browser
 
    Admin tries to login to Testlink with invalid login parameters
+
+.. code:: robotframework
+
        Open Testlink login page
        Fill username
        Input Password   ${PASSWORD_FIELD}  ${INVALID_PASSWORD}
@@ -67,17 +70,12 @@ Admin yrittää kirjautua Testlinkkiin oikeilla tunnuksillaan.
        [Teardown]   Close Browser
 
    Admin tries to inject javascript alert function to login page as password parameter
+
+.. code:: robotframework
+
        Open Testlink login page
        Fill username
        Input Password   ${PASSWORD_FIELD}   ${FATAL_PASSWORD}
        Click Button     login_submit
        Location Should Be  ${TESTLINK_LOGIN}
        [Teardown]   Close Browser 
-
-
-
-.. code:: robotframework
-
-   | *** Keyword ***  |                        |         |
-   | My Keyword       | [Arguments]            | ${path} |
-   |                  | Directory Should Exist | ${path} |
