@@ -45,6 +45,7 @@ Login testit
        Input Text    ${USERNAME_FIELD}   ${VALID_USERNAME} 
 
 Admin yrittää kirjautua Testlinkkiin oikeilla tunnuksillaan.
+
 .. code:: robotframework
    *** Test Cases ***
    Admin tries to login to Testlink with valid login parameters
