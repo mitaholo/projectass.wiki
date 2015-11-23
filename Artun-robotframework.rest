@@ -27,7 +27,6 @@ Login testin asetukset
    Library       Selenium2Library  5
 
    *** Variables ***
-   ${MESSAGE}    Hello, world!
    ${TESTLINK_LOGIN}   http://localhost/testlink/login.php
    ${USERNAME_FIELD}   tl_login
    ${PASSWORD_FIELD}   tl_password
