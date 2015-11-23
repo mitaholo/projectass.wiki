@@ -58,10 +58,12 @@ Admin yrittää kirjautua Testlinkkiin oikeilla tunnuksillaan.
        Location Should Be  http://localhost/testlink/index.php?caller=login
        [Teardown]   Close Browser
 
-   Admin tries to login to Testlink with invalid login parameters
+Admin yrittää kirjautua Testlinkkiin väärillä tunnuksilla.
+Oletettavasti admin pysyy kirjautumissivulla.
 
 .. code:: robotframework
 
+       Admin tries to login to Testlink with invalid login parameters
        Open Testlink login page
        Fill username
        Input Password   ${PASSWORD_FIELD}  ${INVALID_PASSWORD}
@@ -69,10 +71,11 @@ Admin yrittää kirjautua Testlinkkiin oikeilla tunnuksillaan.
        Location Should Be    ${TESTLINK_LOGIN}
        [Teardown]   Close Browser
 
-   Admin tries to inject javascript alert function to login page as password parameter
+Admin yrittää kokeilla onko login sivu suojattu javascript hyökkäyksiltä, lisäämällä javascriptiä salasana kenttään.
 
 .. code:: robotframework
 
+       Admin tries to inject javascript alert function to login page as password parameter
        Open Testlink login page
        Fill username
        Input Password   ${PASSWORD_FIELD}   ${FATAL_PASSWORD}
