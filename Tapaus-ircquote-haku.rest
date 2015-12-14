@@ -1,0 +1,105 @@
+.. default-role:: code
+
+============
+Tapaus ircquotes haku
+============
+
+Selain: Firefox
+Käyttöjärjestelmä: Ubuntu
+
+Teemu Testimies
+Ammatti: Testaaja
+Ikä: 35
+
+Haluaa rentoutua hetkeksi työn keskellä ja menee hauskalle sivulle
+
+
+Päätoimija: Teemu Testimies
+
+
+=====================
+Tapaus ircquotes haku - Testit
+=====================
+
+Teemu on tauolla ja päättää mennä ircquotes-sivustolle.
+
+.. code:: robotframework
+
+   *** Settings ***
+   Library  Selenium2Library  5
+
+
+Teemu avaa selaimen.
+
+.. code:: robotframework
+
+   *** Test Cases ***
+
+   Avaa selain
+      Open Browser  http://ircquotes.fi/
+      Maximize Browser Window
+      Set Selenium Speed  1
+
+
+
+Teemu päättää mennä hakusivulle.
+
+.. code:: robotframework
+
+   *** Test Cases ***
+
+   Mene hakusivulle
+      Click Link  Haku
+      Page Should Contain  Hakusana:
+
+Teemu päättää hakea banaaniaiheisia juttuja tietyltä kanavalta
+
+.. code:: robotframework
+
+   *** Test Cases ***
+
+   Tee haku
+      Input Text  search  banaani
+      Input Text  chan  msg
+      Click Button  Hae
+      Page Should Contain  Eiffel-torni
+
+	    
+Teemu löytää Eiffel-torniin liittyvän banaaniaiheisen jutun ja
+päättää katsoa mitä muuta käyttäjä on julkaissut
+		
+.. code:: robotframework
+
+   *** Test Cases ***
+
+   Valitse quote
+      Click Link  109095
+      Page Should Contain  	Ironside
+	  
+	  
+Teemu klikkaa käyttäjän nimeä
+
+.. code:: robotframework
+
+   *** Test Cases ***
+
+   Klikkaa nimeä
+      Click Link  Ironside
+      Location Should Be  http://ircquotes.fi/userdetails.php?id=8155
+	  
+	  
+Teemu lukee käyttäjästä jätettyjä arvosteluja, mutta tauko on loppu ja
+hänen pitää mennä takaisin oikeisiin töihin.
+
+.. code:: robotframework
+
+   *** Test Cases ***
+
+   Sulje selain
+      Close Browser
+
+
+Kaikki onnistui hiphei
+
+
+<input name="save_results[749]" onclick="document.getElementById('save_button_clicked').value=749;return checkSubmitForStatusCombo('statusSingle_749','n')" value="Save execution" type="submit">
