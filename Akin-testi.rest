@@ -1,0 +1,57 @@
+.. default-role:: code
+
+===========
+Tapaus Aki
+===========
+
+Selain: Firefox
+Kayttojarjestelma: Ubuntu
+
+Aki Pylvalainen
+Ammatti: opiskelija
+Ika: 22
+
+Aki haluaa etsia satunnaisia kommentteja IRCQuotesista.
+
+===================
+Tapaus Aki - Testi
+===================
+
+Aki tekee alkuasetukset.
+
+.. code:: robotframework
+
+   *** Settings ***
+   Library  Selenium2Library  5
+
+Aki avaa selaimen.
+
+.. code:: robotframework
+
+   *** Test Cases ***
+
+   Avataan selain
+      Open Browser  http://www.ircquotes.fi/  Firefox
+      Maximize Browser Window
+      Set Selenium Speed  0.5
+
+Aki etsii linkin "Satunnaiset" ja klikkaa siita.
+
+.. code:: robotframework
+
+   *** Test Cases ***
+
+   Etsitaan satunnaiset
+      Click Link  Satunnaiset
+      Location Should Be  http://www.ircquotes.fi/list.php?sort=rand
+
+Satunnaisia komentteja loytyy ja kaikki ovat tyytyvaisia.
+
+.. code:: robotframework
+
+   *** Test Cases ***
+
+   Close Browser
+      Close Browser
+
+Testi on paattynyt.
