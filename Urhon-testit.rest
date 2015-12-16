@@ -5,7 +5,7 @@ Urhon Testit
 ============
 
 Selain: Firefox
-Käyttöjärjestelmä: Ubuntu 14.04
+Käyttöjärjestelmä: Ubuntu 14.04.3 LTS
 
 Urho Laukkarinen
 Ammatti: Opiskelija
