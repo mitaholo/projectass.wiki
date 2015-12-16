@@ -18,7 +18,7 @@ Päätoimija: Urho
 Rooli: admin
 
 ================
-Testitapaukset
+Asetukset
 ================
 
 .. code:: robotframework
@@ -26,6 +26,12 @@ Testitapaukset
    *** Settings ***
    Library  Selenium2Library  5
 
+================
+Testitapaukset
+================
+Urho avaa selaimen
+
+.. code:: robotframework
 
    *** Test Cases ***
 
@@ -34,11 +40,19 @@ Testitapaukset
       Maximize Browser Window
       Set Selenium Speed  0
 
+Urho kirjautuu sisään admin-käyttäjällä
+
+.. code:: robotframework
+
    Kirjaudutaan sisään
       Input Text  tl_login  admin
       Input Password  tl_password  admin
       Click Button  login_submit
       Location Should Be  http://localhost/testlink/index.php?caller=login
+
+Urho siirtyy käyttäjienhallintasivulle
+
+.. code:: robotframework
 
    Siirrytään käyttäjienhallintasivulle
       Select Frame  titlebar
@@ -47,13 +61,25 @@ Testitapaukset
       Select Frame  mainframe
       Page Should Contain  Assign Test Project roles
 
+Urho tarkistaa löytyykö hänen käyttäjätunnus
+
+.. code:: robotframework
+
    Tarkistetaan löytyykö Urhon käyttäjätunnus
       Page Should Contain  uuppi
+
+Urho kirjautuu ulos
+
+.. code:: robotframework
 
    Kirjaudutaan ulos
       Select Frame  titlebar
       Click Link  logout.php
       Location Should Be  http://localhost/testlink/login.php?note=logout
+
+Urho sulkee selaimen
+
+.. code:: robotframework
 
    Suljetaan selain
 	Close Browser
